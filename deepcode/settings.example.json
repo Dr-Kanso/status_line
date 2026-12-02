@@ -1,0 +1,45 @@
+{
+  "contextWindow": "1M",
+  "statusline": {
+    "enabled": true,
+    "refreshMs": 2000,
+    "separator": " ┃ ",
+    "providers": [
+      {
+        "id": "model",
+        "type": "module",
+        "path": "/home/YOU/.deepcode/statusline/model.mjs",
+        "color": "#c084fc",
+        "maxLength": 48
+      },
+      {
+        "id": "ctx",
+        "type": "module",
+        "path": "/home/YOU/.deepcode/statusline/ctx.mjs",
+        "color": "#22d3ee",
+        "newLine": true
+      },
+      {
+        "id": "sess",
+        "type": "module",
+        "path": "/home/YOU/.deepcode/statusline/sess.mjs",
+        "color": "#fbbf24",
+        "maxLength": 60
+      },
+      {
+        "id": "month",
+        "type": "module",
+        "path": "/home/YOU/.deepcode/statusline/meters.mjs",
+        "color": "#4ade80",
+        "maxLength": 60
+      },
+      {
+        "id": "bal",
+        "type": "module",
+        "path": "/home/YOU/.deepcode/statusline/balance.mjs",
+        "color": "#fb7185",
+        "maxLength": 40
+      }
+    ]
+  }
+}

@@ -10,6 +10,9 @@ the per-model weekly quota that Claude Code doesn't expose to status lines on it
 
 Stdlib Python only. No dependencies, no config file.
 
+> **Other status lines in this repo:** [`deepcode/`](deepcode/README.md) for Deep Code, and
+> [`agy/`](agy/README.md) for the Antigravity CLI.
+
 ## What it shows
 
 | Segment | Meaning |
